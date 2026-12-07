@@ -5,9 +5,9 @@
     "base_image": "ubuntu:24.04",
     "distro": "noble",
     "edition": "community",
-    "version": "2.5.0p15",
-    "release_tag": "2.5.0p15-noble",
-    "sha256": "34706eefd952e7b3ee713dd90c13ff26d1aacf4485d3ad5433422a649022eb5e",
+    "version": "2.5.0p22",
+    "release_tag": "2.5.0p22-noble",
+    "sha256": "737e40c965a69f643335d27a53415724c8acbba74ed24b3a1953364b651b6ec0",
     "extra_packages": ""
   },
   {
@@ -16,9 +16,9 @@
     "base_image": "debian:13",
     "distro": "trixie",
     "edition": "community",
-    "version": "2.5.0p15",
-    "release_tag": "2.5.0p15-trixie",
-    "sha256": "14c6844d640fa03820fcadd43f7364b1bf0d40b2b545dbc58204855a3bcbf022",
+    "version": "2.5.0p22",
+    "release_tag": "2.5.0p22-trixie",
+    "sha256": "e31d26c63f4db87917a82b1978c4642ea065257f6d63b40d9952cb9c010426b2",
     "extra_packages": "php8.4-cgi"
   }
 ]
